@@ -1,4 +1,4 @@
-`include "env/environment.sv"
+`include "environment/environment.sv"
 
 program test(Adder_ib intf);
 	environment env;

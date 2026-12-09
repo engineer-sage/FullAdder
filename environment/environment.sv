@@ -1,9 +1,9 @@
-`include "env/transaction.sv"
-`include "env/generator.sv"
-`include "env/driver.sv"
-`include "env/coverage.sv"
-`include "env/monitor.sv"
-`include "env/scoreboard.sv"
+`include "environment/transaction.sv"
+`include "environment/generator.sv"
+`include "environment/driver.sv"
+`include "environment/coverage.sv"
+`include "environment/monitor.sv"
+`include "environment/scoreboard.sv"
 
 class environment;
 
